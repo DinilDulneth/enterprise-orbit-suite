@@ -158,7 +158,7 @@ function ModulePage() {
                   <div className="flex items-center justify-between"><p className="text-sm text-muted-foreground">{label}</p>
                     <span className={`flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium ${down ? "bg-destructive/10 text-destructive" : "bg-success/15 text-success"}`}>{down ? <TrendingDown className="h-3 w-3" /> : <TrendingUp className="h-3 w-3" />}{delta}</span></div>
                   <p className="mt-2 text-2xl font-bold text-card-foreground">{value}</p>
-                  <div className="mt-2 h-10"><ResponsiveContainer><LineChart data={d.sparks[i]}><Line type="monotone" dataKey="v" stroke={C[i]} strokeWidth={2} dot={false} /></LineChart></ResponsiveContainer></div>
+                  <div className="mt-2 h-10"><ResponsiveContainer><LineChart data={d.sparks[i] ?? []}><Line type="monotone" dataKey="v" stroke={C[i]} strokeWidth={2} dot={false} /></LineChart></ResponsiveContainer></div>
                 </div>
               );
             })}
