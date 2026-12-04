@@ -114,4 +114,6 @@ export const modules: Module[] = [
     rows: [["ERP Rollout", "Ravi", "Jan 15", "68%", "On Track"], ["New Warehouse", "Kevin", "Feb 28", "34%", "On Track"], ["Line E Setup", "Dinesh", "Dec 20", "82%", "At Risk"], ["Brand Refresh", "Amaya", "Dec 12", "95%", "On Track"], ["ISO Audit Prep", "Sara", "Jan 05", "40%", "Delayed"]] },
 ];
 
+export const MAP_MODULES = ["stock-warehouse", "multi-branch", "fleet", "distribution", "logistics", "supplier-vendor"];
+export const hueOf = (slug: string) => (modules.findIndex((m) => m.slug === slug) * 37 + 280) % 360;
 export const getModule = (slug: string) => modules.find((m) => m.slug === slug);
